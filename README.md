@@ -27,3 +27,9 @@ KFCSAux expone los campos de gas independiente a kOS. KFCSPitch lee el mando de 
 Consulta el [historial](CHANGELOG.md) y el [diseño inicial de transición](Docs/Transicion-X2.md). Ese diseño documenta la versión 0.5.0 y sus grupos de acción antiguos.
 
 Los mods externos y el juego se instalan por separado. Véase [LICENSE](LICENSE).
+
+## Licencia
+
+Copyright © 2026 eontech64.
+
+El código, los complementos, la documentación y el diseño del K-35 Kestrel X2 propios de este proyecto se distribuyen bajo la [GNU General Public License, versión 3](LICENSE) (GPL-3.0-only). Puedes usarlos, modificarlos y redistribuirlos conforme a sus términos. El juego y los mods de terceros conservan sus respectivas licencias.
